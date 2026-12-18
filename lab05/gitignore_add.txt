@@ -1,0 +1,3 @@
+# додайте до .gitignore, якщо ще немає
+.venv/
+__pycache__/
