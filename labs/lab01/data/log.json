@@ -1,0 +1,426 @@
+[
+    {
+        "event": "login",
+        "user": "admin_cloud",
+        "result": "success",
+        "timestamp": "2026-10-16 01:14:01",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "admin_cloud",
+        "result": "failure",
+        "timestamp": "2026-10-16 01:14:01",
+        "args": [],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-11 16:15:47",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-11 16:15:47",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-11 16:16:00",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-11 16:16:00",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-11 16:51:41",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-11 16:51:41",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-11 16:52:20",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-11 16:52:20",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-13 03:30:30",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-13 03:30:30",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-13 07:33:44",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-13 07:33:44",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-13 09:32:30",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-13 09:32:30",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-13 09:33:52",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-13 09:33:52",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-13 09:33:56",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-13 09:33:56",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-13 09:33:58",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-13 09:33:58",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-13 09:34:15",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-13 09:34:15",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-13 09:34:16",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-13 09:34:16",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-13 09:34:18",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-13 09:34:18",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-11-13 09:35:06",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-11-13 09:35:06",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-12-03 20:10:09",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-12-03 20:10:09",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-12-17 09:09:53",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-12-17 09:09:53",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "success",
+        "timestamp": "2026-12-17 09:09:58",
+        "args": [
+            "cloud_architect",
+            "SuperP@ssword123",
+            "00009"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "cloud_architect",
+        "result": "failure",
+        "timestamp": "2026-12-17 09:09:58",
+        "args": [
+            "cloud_architect",
+            "WrongPassword123",
+            "00009"
+        ],
+        "kwargs": {}
+    }
+]

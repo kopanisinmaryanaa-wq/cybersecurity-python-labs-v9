@@ -1,0 +1,6 @@
+url,score,status,missing_headers
+https://secure.example.invalid/,100,PASS,None
+https://legacy.example.invalid/,35,FAIL,"Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options"
+https://api.example.invalid/,75,WARN,X-Frame-Options
+https://portal.example.invalid/,100,PASS,None
+https://minimal.example.invalid/,30,FAIL,"Strict-Transport-Security, Content-Security-Policy, X-Frame-Options, X-Content-Type-Options"
